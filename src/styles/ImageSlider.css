@@ -1,0 +1,100 @@
+.re-slider-wrapper {
+  padding: 30px 20px;
+  background: #111;
+  color: #fff;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.re-slider-title {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #e63946; /* Royal Enfield red */
+}
+
+.re-slider-container {
+  position: relative;
+  max-width: 900px;
+  height: 420px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 3px solid #e63946;
+  box-shadow: 0 0 16px rgba(0, 0, 0, 0.7);
+}
+
+.re-slider-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Buttons */
+.re-slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(10, 10, 10, 0.6);
+  border: none;
+  color: #fff;
+  font-size: 28px;
+  padding: 8px 14px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.re-slider-btn:hover {
+  background: #e63946;
+}
+
+.re-slider-btn.prev {
+  left: 12px;
+}
+
+.re-slider-btn.next {
+  right: 12px;
+}
+
+/* Dots */
+.re-slider-dots {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.re-slider-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #555;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.re-slider-dot.active {
+  background: #e63946;
+  transform: scale(1.2);
+}
+
+/* Loading / error text */
+.re-slider-loading,
+.re-slider-error {
+  text-align: center;
+  padding: 20px;
+  color: #ddd;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .re-slider-container {
+    height: 260px;
+  }
+}
+
+@media (max-width: 480px) {
+  .re-slider-container {
+    height: 220px;
+  }
+}

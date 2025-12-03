@@ -1,0 +1,36 @@
+/* Outer wrapper for layout */
+.map-container {
+  width: 100%;
+  margin-top: 30px;         /* Add spacing above */
+  display: flex;
+  justify-content: center;  /* Center map */
+}
+
+/* Map iframe styling */
+.map-container iframe {
+  width: 100%;
+  max-width: 900px;          /* Controls maximum width */
+  height: 350px;             /* Map height */
+  border-radius: 12px;       /* Rounded corners */
+  border: none;
+  box-shadow: 0 0 18px rgba(255, 0, 0, 0.3); /* RE theme shadow */
+  transition: 0.3s;
+}
+
+/* Optional hover effect */
+.map-container iframe:hover {
+  transform: scale(1.01);
+}
+
+/* Responsive optimization */
+@media (max-width: 768px) {
+  .map-container iframe {
+    height: 280px; /* Smaller devices */
+  }
+}
+
+@media (max-width: 480px) {
+  .map-container iframe {
+    height: 230px;
+  }
+}

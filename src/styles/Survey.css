@@ -1,0 +1,123 @@
+/* Main Container */
+.survey-container {
+  max-width: 550px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #1c1c1c;
+  color: white;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+  text-align: center;
+}
+
+/* Titles */
+.survey-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #e63946;
+}
+
+.survey-subtitle {
+  font-size: 15px;
+  margin-bottom: 25px;
+  color: #cfcfcf;
+}
+
+/* Form */
+.survey-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.survey-form input,
+.survey-form select,
+.survey-form textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  background: #2e2e2e;
+  color: white;
+}
+
+.survey-form input:focus,
+.survey-form select:focus,
+.survey-form textarea:focus {
+  outline: 2px solid #e63946;
+}
+
+/* Submit Button */
+.submit-btn {
+  padding: 13px;
+  background: #e63946;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #ff4b5c;
+}
+
+/* Popup Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-box {
+  background: #ffffff;
+  color: #111;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  width: 300px;
+  animation: pop 0.3s ease;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.7);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.close-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #e63946;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  background: #ff4b5c;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .survey-container {
+    margin: 20px;
+    padding: 18px;
+  }
+
+  .survey-title {
+    font-size: 24px;
+  }
+}

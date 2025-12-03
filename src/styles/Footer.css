@@ -1,0 +1,124 @@
+/* Footer main wrapper */
+.footer {
+  background: #0d0d0d;
+  color: white;
+  padding: 50px 25px 30px;
+  width: 100%;
+  border-top: 3px solid #e63946; /* Royal Enfield red */
+}
+
+/* Responsive centered container */
+.footer-container {
+  max-width: 1100px;
+  margin: auto;
+
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Brand */
+.footer-brand {
+  color: #e63946;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Columns */
+.footer-col h4 {
+  color: #e63946;
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+/* Paragraph */
+.footer-col p {
+  color: #cfcfcf;
+  max-width: 250px;
+  line-height: 1.5;
+}
+
+/* Links */
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin: 8px 0;
+}
+
+.footer-col ul li a {
+  color: #ddd;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #e63946;
+  padding-left: 5px;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.icon {
+  font-size: 24px;
+  color: #e63946;
+  padding: 8px;
+  border-radius: 50%;
+  background: #1a1a1a;
+  transition: 0.3s;
+}
+
+.icon:hover {
+  background: #e63946;
+  color: white;
+  transform: scale(1.15);
+}
+
+/* Horizontal Line with icon */
+.footer-line {
+  margin: 40px auto 20px;
+  width: 100%;
+  max-width: 900px;
+  height: 1px;
+  background: #333;
+  position: relative;
+}
+
+.line-icon {
+  position: absolute;
+  left: 50%;
+  top: -14px;
+  transform: translateX(-50%);
+  background: #0d0d0d;
+  padding: 0 10px;
+  font-size: 20px;
+  color: #e63946;
+}
+
+/* Bottom text */
+.footer-bottom {
+  text-align: center;
+  font-size: 14px;
+  color: #bbb;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}

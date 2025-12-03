@@ -1,0 +1,20 @@
+/* Make sure the page takes full height */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+/* Main layout wrapper */
+.app-layout {
+  min-height: 100vh;        /* full viewport height */
+  display: flex;
+  flex-direction: column;   /* header -> main -> footer vertical */
+}
+
+/* Main content grows to fill space */
+.app-main {
+  flex: 1;                  /* pushes footer to bottom if content is short */
+  padding: 20px;            /* optional */
+}
